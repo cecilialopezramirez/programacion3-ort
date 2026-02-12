@@ -1,0 +1,253 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{136AD00D-7C3C-4870-998C-2E52650BC14F}|LogicaDatos\\LogicaDatos.csproj|c:\\users\\cecil\\onedrive\\escritorio\\ort\\programaci\u00F3n 3\\segundo obligatorio completo\\lucianaprates316885-cecilialopez287806\\codigo\\api\\logicadatos\\repositorios\\repositoriomovimientos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136AD00D-7C3C-4870-998C-2E52650BC14F}|LogicaDatos\\LogicaDatos.csproj|solutionrelative:logicadatos\\repositorios\\repositoriomovimientos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2BC5C16-64D1-47D2-9B43-FA0DA60DDA47}|LogicaAplicacion\\LogicaAplicacion.csproj|c:\\users\\cecil\\onedrive\\escritorio\\ort\\programaci\u00F3n 3\\segundo obligatorio completo\\lucianaprates316885-cecilialopez287806\\codigo\\api\\logicaaplicacion\\casosdeuso\\culistarmovimientosresumen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2BC5C16-64D1-47D2-9B43-FA0DA60DDA47}|LogicaAplicacion\\LogicaAplicacion.csproj|solutionrelative:logicaaplicacion\\casosdeuso\\culistarmovimientosresumen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04A5B6B0-E5D5-4AB9-BCF6-7BA0F68D4EFB}|WebAPI\\WebAPI.csproj|c:\\users\\cecil\\onedrive\\escritorio\\ort\\programaci\u00F3n 3\\segundo obligatorio completo\\lucianaprates316885-cecilialopez287806\\codigo\\api\\webapi\\controllers\\movimientoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04A5B6B0-E5D5-4AB9-BCF6-7BA0F68D4EFB}|WebAPI\\WebAPI.csproj|solutionrelative:webapi\\controllers\\movimientoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2BC5C16-64D1-47D2-9B43-FA0DA60DDA47}|LogicaAplicacion\\LogicaAplicacion.csproj|c:\\users\\cecil\\onedrive\\escritorio\\ort\\programaci\u00F3n 3\\segundo obligatorio completo\\lucianaprates316885-cecilialopez287806\\codigo\\api\\logicaaplicacion\\casosdeuso\\cubuscarmovporfecha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2BC5C16-64D1-47D2-9B43-FA0DA60DDA47}|LogicaAplicacion\\LogicaAplicacion.csproj|solutionrelative:logicaaplicacion\\casosdeuso\\cubuscarmovporfecha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04A5B6B0-E5D5-4AB9-BCF6-7BA0F68D4EFB}|WebAPI\\WebAPI.csproj|c:\\users\\cecil\\onedrive\\escritorio\\ort\\programaci\u00F3n 3\\segundo obligatorio completo\\lucianaprates316885-cecilialopez287806\\codigo\\api\\webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04A5B6B0-E5D5-4AB9-BCF6-7BA0F68D4EFB}|WebAPI\\WebAPI.csproj|solutionrelative:webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0D16F93-5D76-47EE-ACF1-5F0099C5A699}|DTOs\\DTOs.csproj|c:\\users\\cecil\\onedrive\\escritorio\\ort\\programaci\u00F3n 3\\segundo obligatorio completo\\lucianaprates316885-cecilialopez287806\\codigo\\api\\dtos\\articulolistardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0D16F93-5D76-47EE-ACF1-5F0099C5A699}|DTOs\\DTOs.csproj|solutionrelative:dtos\\articulolistardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0D16F93-5D76-47EE-ACF1-5F0099C5A699}|DTOs\\DTOs.csproj|c:\\users\\cecil\\onedrive\\escritorio\\ort\\programaci\u00F3n 3\\segundo obligatorio completo\\lucianaprates316885-cecilialopez287806\\codigo\\api\\dtos\\movimientodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0D16F93-5D76-47EE-ACF1-5F0099C5A699}|DTOs\\DTOs.csproj|solutionrelative:dtos\\movimientodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|c:\\users\\cecil\\onedrive\\escritorio\\ort\\programaci\u00F3n 3\\segundo obligatorio completo\\lucianaprates316885-cecilialopez287806\\codigo\\api\\logicanegocio\\interfacesrepositorios\\irepositoriomovimientos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|solutionrelative:logicanegocio\\interfacesrepositorios\\irepositoriomovimientos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0D16F93-5D76-47EE-ACF1-5F0099C5A699}|DTOs\\DTOs.csproj|c:\\users\\cecil\\onedrive\\escritorio\\ort\\programaci\u00F3n 3\\segundo obligatorio completo\\lucianaprates316885-cecilialopez287806\\codigo\\api\\dtos\\tipomovimientodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0D16F93-5D76-47EE-ACF1-5F0099C5A699}|DTOs\\DTOs.csproj|solutionrelative:dtos\\tipomovimientodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04A5B6B0-E5D5-4AB9-BCF6-7BA0F68D4EFB}|WebAPI\\WebAPI.csproj|c:\\users\\cecil\\onedrive\\escritorio\\ort\\programaci\u00F3n 3\\segundo obligatorio completo\\lucianaprates316885-cecilialopez287806\\codigo\\api\\webapi\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04A5B6B0-E5D5-4AB9-BCF6-7BA0F68D4EFB}|WebAPI\\WebAPI.csproj|solutionrelative:webapi\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0D16F93-5D76-47EE-ACF1-5F0099C5A699}|DTOs\\DTOs.csproj|c:\\users\\cecil\\onedrive\\escritorio\\ort\\programaci\u00F3n 3\\segundo obligatorio completo\\lucianaprates316885-cecilialopez287806\\codigo\\api\\dtos\\usuariologueadodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0D16F93-5D76-47EE-ACF1-5F0099C5A699}|DTOs\\DTOs.csproj|solutionrelative:dtos\\usuariologueadodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136AD00D-7C3C-4870-998C-2E52650BC14F}|LogicaDatos\\LogicaDatos.csproj|c:\\users\\cecil\\onedrive\\escritorio\\ort\\programaci\u00F3n 3\\segundo obligatorio completo\\lucianaprates316885-cecilialopez287806\\codigo\\api\\logicadatos\\migrations\\20240412203915_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136AD00D-7C3C-4870-998C-2E52650BC14F}|LogicaDatos\\LogicaDatos.csproj|solutionrelative:logicadatos\\migrations\\20240412203915_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136AD00D-7C3C-4870-998C-2E52650BC14F}|LogicaDatos\\LogicaDatos.csproj|c:\\users\\cecil\\onedrive\\escritorio\\ort\\programaci\u00F3n 3\\segundo obligatorio completo\\lucianaprates316885-cecilialopez287806\\codigo\\api\\logicadatos\\repositorios\\repositoriousuariosef.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136AD00D-7C3C-4870-998C-2E52650BC14F}|LogicaDatos\\LogicaDatos.csproj|solutionrelative:logicadatos\\repositorios\\repositoriousuariosef.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04A5B6B0-E5D5-4AB9-BCF6-7BA0F68D4EFB}|WebAPI\\WebAPI.csproj|c:\\users\\cecil\\onedrive\\escritorio\\ort\\programaci\u00F3n 3\\segundo obligatorio completo\\lucianaprates316885-cecilialopez287806\\codigo\\api\\webapi\\token\\manejadortoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04A5B6B0-E5D5-4AB9-BCF6-7BA0F68D4EFB}|WebAPI\\WebAPI.csproj|solutionrelative:webapi\\token\\manejadortoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 277,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CUListarMovimientosResumen.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\LogicaAplicacion\\CasosDeUso\\CUListarMovimientosResumen.cs",
+              "RelativeDocumentMoniker": "LogicaAplicacion\\CasosDeUso\\CUListarMovimientosResumen.cs",
+              "ToolTip": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\LogicaAplicacion\\CasosDeUso\\CUListarMovimientosResumen.cs",
+              "RelativeToolTip": "LogicaAplicacion\\CasosDeUso\\CUListarMovimientosResumen.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-27T22:02:54.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RepositorioMovimientos.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\LogicaDatos\\Repositorios\\RepositorioMovimientos.cs",
+              "RelativeDocumentMoniker": "LogicaDatos\\Repositorios\\RepositorioMovimientos.cs",
+              "ToolTip": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\LogicaDatos\\Repositorios\\RepositorioMovimientos.cs",
+              "RelativeToolTip": "LogicaDatos\\Repositorios\\RepositorioMovimientos.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-27T22:01:29.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\WebAPI\\Program.cs",
+              "RelativeToolTip": "WebAPI\\Program.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAwwB0AAABTAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T00:51:41.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CUBuscarMovPorFecha.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\LogicaAplicacion\\CasosDeUso\\CUBuscarMovPorFecha.cs",
+              "RelativeDocumentMoniker": "LogicaAplicacion\\CasosDeUso\\CUBuscarMovPorFecha.cs",
+              "ToolTip": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\LogicaAplicacion\\CasosDeUso\\CUBuscarMovPorFecha.cs",
+              "RelativeToolTip": "LogicaAplicacion\\CasosDeUso\\CUBuscarMovPorFecha.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T00:51:15.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ArticuloListarDTO.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\DTOs\\ArticuloListarDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\ArticuloListarDTO.cs",
+              "ToolTip": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\DTOs\\ArticuloListarDTO.cs",
+              "RelativeToolTip": "DTOs\\ArticuloListarDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-20T00:35:55.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MovimientosController.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\WebAPI\\Controllers\\MovimientosController.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Controllers\\MovimientosController.cs",
+              "ToolTip": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\WebAPI\\Controllers\\MovimientosController.cs",
+              "RelativeToolTip": "WebAPI\\Controllers\\MovimientosController.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAtwBkAAABFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-19T14:39:16.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IRepositorioMovimientos.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\LogicaNegocio\\InterfacesRepositorios\\IRepositorioMovimientos.cs",
+              "RelativeDocumentMoniker": "LogicaNegocio\\InterfacesRepositorios\\IRepositorioMovimientos.cs",
+              "ToolTip": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\LogicaNegocio\\InterfacesRepositorios\\IRepositorioMovimientos.cs",
+              "RelativeToolTip": "LogicaNegocio\\InterfacesRepositorios\\IRepositorioMovimientos.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-19T20:41:21.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TipoMovimientoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\DTOs\\TipoMovimientoDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\TipoMovimientoDTO.cs",
+              "ToolTip": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\DTOs\\TipoMovimientoDTO.cs",
+              "RelativeToolTip": "DTOs\\TipoMovimientoDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-19T22:24:22.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MovimientoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\DTOs\\MovimientoDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\MovimientoDTO.cs",
+              "ToolTip": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\DTOs\\MovimientoDTO.cs",
+              "RelativeToolTip": "DTOs\\MovimientoDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-19T22:24:25.739Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\WebAPI\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\WebAPI\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "WebAPI\\Controllers\\UsuariosController.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-19T16:00:52.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UsuarioLogueadoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\DTOs\\UsuarioLogueadoDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\UsuarioLogueadoDTO.cs",
+              "ToolTip": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\DTOs\\UsuarioLogueadoDTO.cs",
+              "RelativeToolTip": "DTOs\\UsuarioLogueadoDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-19T16:05:43.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RepositorioUsuariosEF.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\LogicaDatos\\Repositorios\\RepositorioUsuariosEF.cs",
+              "RelativeDocumentMoniker": "LogicaDatos\\Repositorios\\RepositorioUsuariosEF.cs",
+              "ToolTip": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\LogicaDatos\\Repositorios\\RepositorioUsuariosEF.cs",
+              "RelativeToolTip": "LogicaDatos\\Repositorios\\RepositorioUsuariosEF.cs",
+              "ViewState": "AQIAADwAAAAAAAAAAAArwEQAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-19T15:05:07.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20240412203915_inicial.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\LogicaDatos\\Migrations\\20240412203915_inicial.cs",
+              "RelativeDocumentMoniker": "LogicaDatos\\Migrations\\20240412203915_inicial.cs",
+              "ToolTip": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\LogicaDatos\\Migrations\\20240412203915_inicial.cs",
+              "RelativeToolTip": "LogicaDatos\\Migrations\\20240412203915_inicial.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAgAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-19T19:57:57.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ManejadorToken.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\WebAPI\\Token\\ManejadorToken.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Token\\ManejadorToken.cs",
+              "ToolTip": "C:\\Users\\cecil\\OneDrive\\Escritorio\\ORT\\Programaci\u00F3n 3\\Segundo Obligatorio completo\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\Api\\WebAPI\\Token\\ManejadorToken.cs",
+              "RelativeToolTip": "WebAPI\\Token\\ManejadorToken.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAAABIAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-19T18:24:51.748Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

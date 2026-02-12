@@ -1,0 +1,43 @@
+﻿@model IEnumerable<LogicaNegocio.Dominio.Usuario>
+
+<h1 class="m-3 p-4 text-center">Lista de usuarios</h1>
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Nombre</th>
+            <th>Apellido</th>
+            <th>Email</th>
+            <th>Contraseña</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model != null && Model.Any())
+        {
+            foreach (var item in Model)
+            {
+                <tr>
+                    <td>@Html.DisplayFor(modelItem => item.Id)</td>
+                    <td>@Html.DisplayFor(modelItem => item.Nombre)</td>
+                    <td>@Html.DisplayFor(modelItem => item.Apellido)</td>
+                    <td>@Html.DisplayFor(modelItem => item.Email)</td>
+                    <td>@Html.DisplayFor(modelItem => item.Contraseña)</td>
+                    <td>
+                        @Html.ActionLink("Modificar", "ModificarUsuario", new { id = item.Id }) |
+                        @Html.ActionLink("Borrar", "BorrarUsuario", new { id = item.Id })
+                    </td>
+                </tr>
+              
+            }
+        }
+        else
+        {
+            <tr>
+                <td colspan="6" class="text-center">No hay usuarios ingresados</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@Html.ActionLink("Crear Usuario", "CrearUsuario")

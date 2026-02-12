@@ -1,0 +1,53 @@
+﻿@model IEnumerable<LogicaNegocio.Dominio.Pedido>
+
+@{
+    ViewData["Title"] = "BuscarPedidoPorFecha";
+}
+
+<h1>Buscar Pedido Por Fecha</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<form method="post" action="/Pedidos/BuscarPedidoPorFecha">
+    <label>Buscar por fecha:</label>
+    <input type="date" name="fecha">
+    <input type="submit" value="Buscar" />
+</form>
+
+<table class="table">
+    <thead>
+        <tr> 
+            <th>
+                @Html.DisplayNameFor(model => model.FechaEntrega)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Cliente)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Anulado)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr> 
+
+            <td>
+                @Html.DisplayFor(modelItem => item.FechaEntrega)
+            </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Cliente.RazonSocial)
+                </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Anulado)
+            </td>
+            <td>
+                @Html.ActionLink("Anular", "Anular", new { id=item.Id }) 
+            </td>
+        </tr>
+        }
+        <p>@ViewBag.Mensaje</p>
+    </tbody>
+</table>

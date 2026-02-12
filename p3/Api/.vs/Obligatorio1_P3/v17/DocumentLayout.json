@@ -1,0 +1,503 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\logicanegocio\\dominio\\tipomovimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|solutionrelative:logicanegocio\\dominio\\tipomovimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\logicanegocio\\dominio\\nombremovimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|solutionrelative:logicanegocio\\dominio\\nombremovimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0D16F93-5D76-47EE-ACF1-5F0099C5A699}|DTOs\\DTOs.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\dtos\\articulolistardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0D16F93-5D76-47EE-ACF1-5F0099C5A699}|DTOs\\DTOs.csproj|solutionrelative:dtos\\articulolistardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0D16F93-5D76-47EE-ACF1-5F0099C5A699}|DTOs\\DTOs.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\dtos\\mapperarticulos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0D16F93-5D76-47EE-ACF1-5F0099C5A699}|DTOs\\DTOs.csproj|solutionrelative:dtos\\mapperarticulos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0D16F93-5D76-47EE-ACF1-5F0099C5A699}|DTOs\\DTOs.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\dtos\\mapperpedidos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0D16F93-5D76-47EE-ACF1-5F0099C5A699}|DTOs\\DTOs.csproj|solutionrelative:dtos\\mapperpedidos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0D16F93-5D76-47EE-ACF1-5F0099C5A699}|DTOs\\DTOs.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\dtos\\listarpedidodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0D16F93-5D76-47EE-ACF1-5F0099C5A699}|DTOs\\DTOs.csproj|solutionrelative:dtos\\listarpedidodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\logicanegocio\\dominio\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|solutionrelative:logicanegocio\\dominio\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\logicanegocio\\dominio\\movimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|solutionrelative:logicanegocio\\dominio\\movimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\logicanegocio\\dominio\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|solutionrelative:logicanegocio\\dominio\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\logicanegocio\\dominio\\articulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|solutionrelative:logicanegocio\\dominio\\articulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\logicanegocio\\interfacesdominio\\ivalidable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|solutionrelative:logicanegocio\\interfacesdominio\\ivalidable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\logicanegocio\\exprecionespropias\\datosinvalidosexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|solutionrelative:logicanegocio\\exprecionespropias\\datosinvalidosexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136AD00D-7C3C-4870-998C-2E52650BC14F}|LogicaDatos\\LogicaDatos.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\logicadatos\\repositorios\\repositorioarticulosef.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136AD00D-7C3C-4870-998C-2E52650BC14F}|LogicaDatos\\LogicaDatos.csproj|solutionrelative:logicadatos\\repositorios\\repositorioarticulosef.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136AD00D-7C3C-4870-998C-2E52650BC14F}|LogicaDatos\\LogicaDatos.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\logicadatos\\repositorios\\libreriacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136AD00D-7C3C-4870-998C-2E52650BC14F}|LogicaDatos\\LogicaDatos.csproj|solutionrelative:logicadatos\\repositorios\\libreriacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\logicanegocio\\interfacesrepositorios\\irepositorioclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|solutionrelative:logicanegocio\\interfacesrepositorios\\irepositorioclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\logicanegocio\\interfacesrepositorios\\irepositorioarticulos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|solutionrelative:logicanegocio\\interfacesrepositorios\\irepositorioarticulos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\logicanegocio\\interfacesrepositorios\\irepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|solutionrelative:logicanegocio\\interfacesrepositorios\\irepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\logicanegocio\\interfacesrepositorios\\irepositoriopedidos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|solutionrelative:logicanegocio\\interfacesrepositorios\\irepositoriopedidos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\logicanegocio\\interfacesrepositorios\\irepositoriousuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FB1C143-6714-4828-9625-FE8E380B1208}|LogicaNegocio\\LogicaNegocio.csproj|solutionrelative:logicanegocio\\interfacesrepositorios\\irepositoriousuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136AD00D-7C3C-4870-998C-2E52650BC14F}|LogicaDatos\\LogicaDatos.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\logicadatos\\repositorios\\repositoriopedidosef.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136AD00D-7C3C-4870-998C-2E52650BC14F}|LogicaDatos\\LogicaDatos.csproj|solutionrelative:logicadatos\\repositorios\\repositoriopedidosef.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136AD00D-7C3C-4870-998C-2E52650BC14F}|LogicaDatos\\LogicaDatos.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\logicadatos\\repositorios\\repositorioclientesef.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136AD00D-7C3C-4870-998C-2E52650BC14F}|LogicaDatos\\LogicaDatos.csproj|solutionrelative:logicadatos\\repositorios\\repositorioclientesef.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136AD00D-7C3C-4870-998C-2E52650BC14F}|LogicaDatos\\LogicaDatos.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\logicadatos\\repositorios\\repositoriousuariosef.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136AD00D-7C3C-4870-998C-2E52650BC14F}|LogicaDatos\\LogicaDatos.csproj|solutionrelative:logicadatos\\repositorios\\repositoriousuariosef.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04A5B6B0-E5D5-4AB9-BCF6-7BA0F68D4EFB}|WebAPI\\WebAPI.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\webapi\\controllers\\pedidoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04A5B6B0-E5D5-4AB9-BCF6-7BA0F68D4EFB}|WebAPI\\WebAPI.csproj|solutionrelative:webapi\\controllers\\pedidoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04A5B6B0-E5D5-4AB9-BCF6-7BA0F68D4EFB}|WebAPI\\WebAPI.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\webapi\\controllers\\articuloscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04A5B6B0-E5D5-4AB9-BCF6-7BA0F68D4EFB}|WebAPI\\WebAPI.csproj|solutionrelative:webapi\\controllers\\articuloscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2BC5C16-64D1-47D2-9B43-FA0DA60DDA47}|LogicaAplicacion\\LogicaAplicacion.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\logicaaplicacion\\interfacescasosdeuso\\icualta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2BC5C16-64D1-47D2-9B43-FA0DA60DDA47}|LogicaAplicacion\\LogicaAplicacion.csproj|solutionrelative:logicaaplicacion\\interfacescasosdeuso\\icualta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136AD00D-7C3C-4870-998C-2E52650BC14F}|LogicaDatos\\LogicaDatos.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\logicadatos\\migrations\\libreriacontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136AD00D-7C3C-4870-998C-2E52650BC14F}|LogicaDatos\\LogicaDatos.csproj|solutionrelative:logicadatos\\migrations\\libreriacontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2BC5C16-64D1-47D2-9B43-FA0DA60DDA47}|LogicaAplicacion\\LogicaAplicacion.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\logicaaplicacion\\casosdeuso\\cualtausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2BC5C16-64D1-47D2-9B43-FA0DA60DDA47}|LogicaAplicacion\\LogicaAplicacion.csproj|solutionrelative:logicaaplicacion\\casosdeuso\\cualtausuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136AD00D-7C3C-4870-998C-2E52650BC14F}|LogicaDatos\\LogicaDatos.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\logicadatos\\migrations\\20240516151103_anulacionpedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136AD00D-7C3C-4870-998C-2E52650BC14F}|LogicaDatos\\LogicaDatos.csproj|solutionrelative:logicadatos\\migrations\\20240516151103_anulacionpedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{136AD00D-7C3C-4870-998C-2E52650BC14F}|LogicaDatos\\LogicaDatos.csproj|c:\\users\\cecil\\downloads\\e-172608-0\\lucianaprates316885-cecilialopez287806\\codigo\\logicadatos\\migrations\\20240516143623_lineascorreccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{136AD00D-7C3C-4870-998C-2E52650BC14F}|LogicaDatos\\LogicaDatos.csproj|solutionrelative:logicadatos\\migrations\\20240516143623_lineascorreccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Movimiento.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaNegocio\\Dominio\\Movimiento.cs",
+              "RelativeDocumentMoniker": "LogicaNegocio\\Dominio\\Movimiento.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaNegocio\\Dominio\\Movimiento.cs",
+              "RelativeToolTip": "LogicaNegocio\\Dominio\\Movimiento.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-12T17:46:03.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ListarPedidoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\DTOs\\ListarPedidoDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\ListarPedidoDTO.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\DTOs\\ListarPedidoDTO.cs",
+              "RelativeToolTip": "DTOs\\ListarPedidoDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-12T17:44:13.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ArticuloListarDTO.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\DTOs\\ArticuloListarDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\ArticuloListarDTO.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\DTOs\\ArticuloListarDTO.cs",
+              "RelativeToolTip": "DTOs\\ArticuloListarDTO.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAoAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T21:28:22.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MapperPedidos.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\DTOs\\MapperPedidos.cs",
+              "RelativeDocumentMoniker": "DTOs\\MapperPedidos.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\DTOs\\MapperPedidos.cs",
+              "RelativeToolTip": "DTOs\\MapperPedidos.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T21:30:27.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MapperArticulos.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\DTOs\\MapperArticulos.cs",
+              "RelativeDocumentMoniker": "DTOs\\MapperArticulos.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\DTOs\\MapperArticulos.cs",
+              "RelativeToolTip": "DTOs\\MapperArticulos.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T21:29:34.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NombreMovimiento.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaNegocio\\Dominio\\NombreMovimiento.cs",
+              "RelativeDocumentMoniker": "LogicaNegocio\\Dominio\\NombreMovimiento.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaNegocio\\Dominio\\NombreMovimiento.cs",
+              "RelativeToolTip": "LogicaNegocio\\Dominio\\NombreMovimiento.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-12T17:55:28.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TipoMovimiento.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaNegocio\\Dominio\\TipoMovimiento.cs",
+              "RelativeDocumentMoniker": "LogicaNegocio\\Dominio\\TipoMovimiento.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaNegocio\\Dominio\\TipoMovimiento.cs",
+              "RelativeToolTip": "LogicaNegocio\\Dominio\\TipoMovimiento.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-12T17:48:18.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaNegocio\\Dominio\\Usuario.cs",
+              "RelativeDocumentMoniker": "LogicaNegocio\\Dominio\\Usuario.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaNegocio\\Dominio\\Usuario.cs",
+              "RelativeToolTip": "LogicaNegocio\\Dominio\\Usuario.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABEAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T21:16:57.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Articulo.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaNegocio\\Dominio\\Articulo.cs",
+              "RelativeDocumentMoniker": "LogicaNegocio\\Dominio\\Articulo.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaNegocio\\Dominio\\Articulo.cs",
+              "RelativeToolTip": "LogicaNegocio\\Dominio\\Articulo.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAAAAkAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-12T17:45:27.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IValidable.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaNegocio\\InterfacesDominio\\IValidable.cs",
+              "RelativeDocumentMoniker": "LogicaNegocio\\InterfacesDominio\\IValidable.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaNegocio\\InterfacesDominio\\IValidable.cs",
+              "RelativeToolTip": "LogicaNegocio\\InterfacesDominio\\IValidable.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-30T18:27:44.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaNegocio\\Dominio\\Pedido.cs",
+              "RelativeDocumentMoniker": "LogicaNegocio\\Dominio\\Pedido.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaNegocio\\Dominio\\Pedido.cs",
+              "RelativeToolTip": "LogicaNegocio\\Dominio\\Pedido.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAswBAAAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T15:06:05.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IRepositorioClientes.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaNegocio\\InterfacesRepositorios\\IRepositorioClientes.cs",
+              "RelativeDocumentMoniker": "LogicaNegocio\\InterfacesRepositorios\\IRepositorioClientes.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaNegocio\\InterfacesRepositorios\\IRepositorioClientes.cs",
+              "RelativeToolTip": "LogicaNegocio\\InterfacesRepositorios\\IRepositorioClientes.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-30T14:08:33.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IRepositorioPedidos.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaNegocio\\InterfacesRepositorios\\IRepositorioPedidos.cs",
+              "RelativeDocumentMoniker": "LogicaNegocio\\InterfacesRepositorios\\IRepositorioPedidos.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaNegocio\\InterfacesRepositorios\\IRepositorioPedidos.cs",
+              "RelativeToolTip": "LogicaNegocio\\InterfacesRepositorios\\IRepositorioPedidos.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-30T14:00:36.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DatosInvalidosException.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaNegocio\\ExprecionesPropias\\DatosInvalidosException.cs",
+              "RelativeDocumentMoniker": "LogicaNegocio\\ExprecionesPropias\\DatosInvalidosException.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaNegocio\\ExprecionesPropias\\DatosInvalidosException.cs",
+              "RelativeToolTip": "LogicaNegocio\\ExprecionesPropias\\DatosInvalidosException.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-30T16:16:12.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IRepositorioArticulos.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaNegocio\\InterfacesRepositorios\\IRepositorioArticulos.cs",
+              "RelativeDocumentMoniker": "LogicaNegocio\\InterfacesRepositorios\\IRepositorioArticulos.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaNegocio\\InterfacesRepositorios\\IRepositorioArticulos.cs",
+              "RelativeToolTip": "LogicaNegocio\\InterfacesRepositorios\\IRepositorioArticulos.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-30T14:08:30.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaNegocio\\InterfacesRepositorios\\IRepositorio.cs",
+              "RelativeDocumentMoniker": "LogicaNegocio\\InterfacesRepositorios\\IRepositorio.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaNegocio\\InterfacesRepositorios\\IRepositorio.cs",
+              "RelativeToolTip": "LogicaNegocio\\InterfacesRepositorios\\IRepositorio.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-30T14:06:43.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RepositorioArticulosEF.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaDatos\\Repositorios\\RepositorioArticulosEF.cs",
+              "RelativeDocumentMoniker": "LogicaDatos\\Repositorios\\RepositorioArticulosEF.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaDatos\\Repositorios\\RepositorioArticulosEF.cs",
+              "RelativeToolTip": "LogicaDatos\\Repositorios\\RepositorioArticulosEF.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAsAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T21:13:57.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RepositorioClientesEF.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaDatos\\Repositorios\\RepositorioClientesEF.cs",
+              "RelativeDocumentMoniker": "LogicaDatos\\Repositorios\\RepositorioClientesEF.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaDatos\\Repositorios\\RepositorioClientesEF.cs",
+              "RelativeToolTip": "LogicaDatos\\Repositorios\\RepositorioClientesEF.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAAAAAoAAAA9AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T21:26:36.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LibreriaContext.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaDatos\\Repositorios\\LibreriaContext.cs",
+              "RelativeDocumentMoniker": "LogicaDatos\\Repositorios\\LibreriaContext.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaDatos\\Repositorios\\LibreriaContext.cs",
+              "RelativeToolTip": "LogicaDatos\\Repositorios\\LibreriaContext.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAAAAoAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T17:47:31.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RepositorioUsuariosEF.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaDatos\\Repositorios\\RepositorioUsuariosEF.cs",
+              "RelativeDocumentMoniker": "LogicaDatos\\Repositorios\\RepositorioUsuariosEF.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaDatos\\Repositorios\\RepositorioUsuariosEF.cs",
+              "RelativeToolTip": "LogicaDatos\\Repositorios\\RepositorioUsuariosEF.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAA9AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T21:18:04.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IRepositorioUsuarios.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaNegocio\\InterfacesRepositorios\\IRepositorioUsuarios.cs",
+              "RelativeDocumentMoniker": "LogicaNegocio\\InterfacesRepositorios\\IRepositorioUsuarios.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaNegocio\\InterfacesRepositorios\\IRepositorioUsuarios.cs",
+              "RelativeToolTip": "LogicaNegocio\\InterfacesRepositorios\\IRepositorioUsuarios.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T21:18:39.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RepositorioPedidosEF.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaDatos\\Repositorios\\RepositorioPedidosEF.cs",
+              "RelativeDocumentMoniker": "LogicaDatos\\Repositorios\\RepositorioPedidosEF.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaDatos\\Repositorios\\RepositorioPedidosEF.cs",
+              "RelativeToolTip": "LogicaDatos\\Repositorios\\RepositorioPedidosEF.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T21:31:52.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ArticulosController.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\WebAPI\\Controllers\\ArticulosController.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Controllers\\ArticulosController.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\WebAPI\\Controllers\\ArticulosController.cs",
+              "RelativeToolTip": "WebAPI\\Controllers\\ArticulosController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T21:29:45.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PedidosController.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\WebAPI\\Controllers\\PedidosController.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Controllers\\PedidosController.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\WebAPI\\Controllers\\PedidosController.cs",
+              "RelativeToolTip": "WebAPI\\Controllers\\PedidosController.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAAABIAAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T21:30:35.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ICUAlta.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaAplicacion\\InterfacesCasosDeUso\\ICUAlta.cs",
+              "RelativeDocumentMoniker": "LogicaAplicacion\\InterfacesCasosDeUso\\ICUAlta.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaAplicacion\\InterfacesCasosDeUso\\ICUAlta.cs",
+              "RelativeToolTip": "LogicaAplicacion\\InterfacesCasosDeUso\\ICUAlta.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAwwAoAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T21:17:48.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CUAltaUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaAplicacion\\CasosDeUso\\CUAltaUsuario.cs",
+              "RelativeDocumentMoniker": "LogicaAplicacion\\CasosDeUso\\CUAltaUsuario.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaAplicacion\\CasosDeUso\\CUAltaUsuario.cs",
+              "RelativeToolTip": "LogicaAplicacion\\CasosDeUso\\CUAltaUsuario.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T21:17:35.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20240516143623_lineascorreccion.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaDatos\\Migrations\\20240516143623_lineascorreccion.cs",
+              "RelativeDocumentMoniker": "LogicaDatos\\Migrations\\20240516143623_lineascorreccion.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaDatos\\Migrations\\20240516143623_lineascorreccion.cs",
+              "RelativeToolTip": "LogicaDatos\\Migrations\\20240516143623_lineascorreccion.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAAACsAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T17:50:03.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "LibreriaContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaDatos\\Migrations\\LibreriaContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "LogicaDatos\\Migrations\\LibreriaContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaDatos\\Migrations\\LibreriaContextModelSnapshot.cs",
+              "RelativeToolTip": "LogicaDatos\\Migrations\\LibreriaContextModelSnapshot.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-23T17:47:10.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20240516151103_anulacionpedido.cs",
+              "DocumentMoniker": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaDatos\\Migrations\\20240516151103_anulacionpedido.cs",
+              "RelativeDocumentMoniker": "LogicaDatos\\Migrations\\20240516151103_anulacionpedido.cs",
+              "ToolTip": "C:\\Users\\cecil\\Downloads\\E-172608-0\\LucianaPrates316885-CeciliaLopez287806\\Codigo\\LogicaDatos\\Migrations\\20240516151103_anulacionpedido.cs",
+              "RelativeToolTip": "LogicaDatos\\Migrations\\20240516151103_anulacionpedido.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-16T15:11:03.77Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

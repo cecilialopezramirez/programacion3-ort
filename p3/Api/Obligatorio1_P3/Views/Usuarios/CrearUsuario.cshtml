@@ -1,0 +1,30 @@
+﻿@model LogicaNegocio.Dominio.Usuario
+
+@{
+    ViewData["Title"] = "CrearUsuario";
+}
+    <div class="container mt-5">
+        <h1 class="text-center">Crear Usuario</h1>
+        <form method="post" enctype="multipart/form-data">
+            <div class="form-group">
+                <label for="Nombre">Nombre</label>
+                <input type="text" class="form-control" id="Nombre" name="Nombre" required />
+            </div>
+            <div class="form-group">
+                <label for="Apellido">Apellido:</label>
+                <input type="text" class="form-control" id="Apellido" name="Apellido" required />
+            </div>
+            <div class="form-group">
+                <label for="Apellido">Email:</label>
+                <input type="text" class="form-control" id="Email" name="Email" required />
+            </div>
+        <div class="form-group">
+            <label for="Apellido">Contraseña:</label>
+            <input type="text" class="form-control" id="Contraseña" name="Contraseña" required />
+        </div>
+
+        <button type="submit" class="btn btn-primary mt-3">Crear</button>
+            <p class="mt-2">@ViewBag.mensaje</p>
+        </form>
+    </div>
+

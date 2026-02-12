@@ -1,0 +1,38 @@
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\bin\Debug\net8.0\LogicaDatos.deps.json
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\bin\Debug\net8.0\LogicaDatos.runtimeconfig.json
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\bin\Debug\net8.0\LogicaDatos.dll
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\bin\Debug\net8.0\LogicaDatos.pdb
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\bin\Debug\net8.0\DTOs.dll
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\bin\Debug\net8.0\LogicaNegocio.dll
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\bin\Debug\net8.0\DTOs.pdb
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\bin\Debug\net8.0\LogicaNegocio.pdb
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\obj\Debug\net8.0\LogicaDatos.csproj.AssemblyReference.cache
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\obj\Debug\net8.0\LogicaDatos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\obj\Debug\net8.0\LogicaDatos.AssemblyInfoInputs.cache
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\obj\Debug\net8.0\LogicaDatos.AssemblyInfo.cs
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\obj\Debug\net8.0\LogicaDatos.csproj.CoreCompileInputs.cache
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\obj\Debug\net8.0\LogicaDa.B8F08538.Up2Date
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\obj\Debug\net8.0\LogicaDatos.dll
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\obj\Debug\net8.0\refint\LogicaDatos.dll
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\obj\Debug\net8.0\LogicaDatos.pdb
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\obj\Debug\net8.0\LogicaDatos.genruntimeconfig.cache
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\obj\Debug\net8.0\ref\LogicaDatos.dll
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\bin\Debug\net8.0\LogicaDatos.deps.json
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\bin\Debug\net8.0\LogicaDatos.runtimeconfig.json
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\bin\Debug\net8.0\LogicaDatos.dll
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\bin\Debug\net8.0\LogicaDatos.pdb
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\bin\Debug\net8.0\DTOs.dll
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\bin\Debug\net8.0\LogicaNegocio.dll
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\bin\Debug\net8.0\DTOs.pdb
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\bin\Debug\net8.0\LogicaNegocio.pdb
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\obj\Debug\net8.0\LogicaDatos.csproj.AssemblyReference.cache
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\obj\Debug\net8.0\LogicaDatos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\obj\Debug\net8.0\LogicaDatos.AssemblyInfoInputs.cache
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\obj\Debug\net8.0\LogicaDatos.AssemblyInfo.cs
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\obj\Debug\net8.0\LogicaDatos.csproj.CoreCompileInputs.cache
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\obj\Debug\net8.0\LogicaDa.B8F08538.Up2Date
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\obj\Debug\net8.0\LogicaDatos.dll
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\obj\Debug\net8.0\refint\LogicaDatos.dll
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\obj\Debug\net8.0\LogicaDatos.pdb
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\obj\Debug\net8.0\LogicaDatos.genruntimeconfig.cache
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaDatos\obj\Debug\net8.0\ref\LogicaDatos.dll

@@ -1,0 +1,61 @@
+﻿@model IEnumerable<DTOs.MovimientoDTO>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Movimientos</h1>
+<p>@ViewBag.Mensaje</p>
+<p>
+    <a asp-action="Create">Crear movimiento</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.FechaYHora)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.IdArticulo)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.IdTipoMovimiento)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.EmailUsuario)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.CantidadUnidades)
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            
+            <td>
+                @Html.DisplayFor(modelItem => item.FechaYHora)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.IdArticulo)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.IdTipoMovimiento)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.EmailUsuario)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.CantidadUnidades)
+            </td>
+           
+        </tr>
+}
+    </tbody>
+</table>
+<p style="text-align:center">
+    @for(int i = 1; i <= ViewBag.Paginas; i++)
+    {
+        <a href="/Temas/TemasPaginados?page=@i">@i | </a>
+    }
+</p>

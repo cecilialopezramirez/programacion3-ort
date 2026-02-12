@@ -1,0 +1,37 @@
+﻿@{
+    ViewData["Title"] = "AgregarArticulo";
+}
+
+<h1>Agregar Articulo</h1>
+
+
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="AgregarArticulo">
+            <div asp-validation-summary="ModelOnly" class="text-danger"> </div>
+            <input name="idPedido" value="@ViewBag.idPedido" hidden />
+            <div class="form-group">
+                <label for="cantidadUnidades" class="control-label">Cantidad</label>
+                <input name="cantidadUnidades" class="form-control" />
+                <span name="cantidadUnidades" class="text-danger"></span>
+            </div>
+            <label for="idArticulo" class="control-label">Articulo</label>
+            <select name="idArticulo">
+                @foreach (var a in ViewBag.Articulos)
+                {
+                    <option value="@a.Id">@a.Nombre</option>
+                }
+            </select>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+            <p>@ViewBag.Mensaje</p>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+

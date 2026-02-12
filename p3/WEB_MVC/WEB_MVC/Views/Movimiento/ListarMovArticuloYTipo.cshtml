@@ -1,0 +1,87 @@
+﻿@using DTOs
+@model IEnumerable<DTOs.MovimientoDTO>
+
+@{
+    ViewData["Title"] = "ListarMovArticuloYTipo";
+}
+
+<h1>Buscar movimientos por articulo y tipo de movimiento</h1>
+
+
+    @using (Html.BeginForm("ListarMovArticuloYTipo", "Movimiento", FormMethod.Post))
+    {
+        <div validation-summary="ModelOnly" class="text-danger"></div>
+        <div class="form-group">
+            <label for="IdArticulo" class="control-label">Artículo:</label>
+            <select name="idArticulo" class="form-control">
+                @foreach (ArticuloDTO articuloDTO in ViewBag.Articulos)
+                {
+                    <option value="@articuloDTO.Id">@articuloDTO.Nombre</option>
+                }
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="IdTipoMovimiento" class="control-label">Tipo de Movimiento:</label>
+            <select name="idTipo" class="form-control">
+                @foreach (TipoMovimientoDTO tipoMovimientoDTO in ViewBag.TipoMovimientos)
+                {
+                    <option value="@tipoMovimientoDTO.Id">@tipoMovimientoDTO.Nombre</option>
+                }
+            </select>
+        </div>
+        <div class="form-group">
+            <input type="submit" value="Buscar" class="btn btn-primary" />
+        </div>
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>
+                        @Html.DisplayNameFor(model => model.Id)
+                    </th>
+                    <th>
+                        @Html.DisplayNameFor(model => model.FechaYHora)
+                    </th>
+                    <th>
+                        @Html.DisplayNameFor(model => model.NombreArticulo)
+                    </th>
+                    <th>
+                        @Html.DisplayNameFor(model => model.TipoMovimiento)
+                    </th>
+                    <th>
+                        @Html.DisplayNameFor(model => model.EmailUsuario)
+                    </th>
+                    <th>
+                        @Html.DisplayNameFor(model => model.CantidadUnidades)
+                    </th>
+                    <th></th>
+                </tr>
+            </thead>
+        <tbody>
+        
+            @foreach (var item in Model)
+            {                
+                <tr>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.Id)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.FechaYHora)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.NombreArticulo)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.TipoMovimiento)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.EmailUsuario)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.CantidadUnidades)
+                    </td>
+                </tr>
+            } 
+        }
+        </tbody>
+    </table>
+} 

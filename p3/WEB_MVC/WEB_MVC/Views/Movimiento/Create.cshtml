@@ -1,0 +1,53 @@
+﻿@model DTOs.MovimientoDTO
+@using DTOs
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Create</h1>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="IdArticulo" class="control-label"></label>
+                <select name="IdArticulo">
+                    @foreach (ArticuloDTO articuloDTO in Model.Articulos)
+                    {
+                        <option value="@articuloDTO.Id">@articuloDTO.Nombre</option>
+                    }
+                    <span asp-validation-for="IdArticulo" class="text-danger"></span>
+                </select>
+            </div>
+            <div class="form-group">
+                <label asp-for="IdTipoMovimiento" class="control-label"></label>
+                <select name="IdTipoMovimiento">
+                    @foreach (TipoMovimientoDTO tipoMovimientoDTO in Model.TipoMovimientos)
+                    {
+                        <option value="@tipoMovimientoDTO.Id">@tipoMovimientoDTO.Nombre</option>
+                    }
+                    <span asp-validation-for="IdTipoMovimiento" class="text-danger"></span>
+                </select>
+            </div>
+            <div class="form-group">
+                <label asp-for="CantidadUnidades" class="control-label"></label>
+                <input asp-for="CantidadUnidades" class="form-control" />
+                <span asp-validation-for="CantidadUnidades" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+        <p>@ViewBag.Mensaje</p>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

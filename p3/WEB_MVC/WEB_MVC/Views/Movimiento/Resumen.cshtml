@@ -1,0 +1,29 @@
+﻿@model IEnumerable<DTOs.MovimientoResumenDTO>
+
+@{
+    ViewData["Title"] = "Resumen";
+}
+
+<h1>Resumen</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+
+<h1>Resumen de Movimientos</h1>
+
+<table class="table">    
+        @foreach (var movP in Model)
+            {
+                <p>Año: @movP.Anio</p>         
+                
+                 @foreach (var tipo in movP.Movimientos)
+                    {
+                        <p>Tipo:@tipo.nombreTipoMov</p>
+                        <p>Cantidad de moviemientos:</p>
+                        <p>@tipo.CantidadPorTipo</p>                
+                    }
+                <p>Total: @movP.Total </p>
+        }    
+    </tbody>
+</table>

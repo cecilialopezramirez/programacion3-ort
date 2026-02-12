@@ -1,0 +1,55 @@
+﻿@model IEnumerable<LogicaNegocio.Dominio.Pedido>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Crear pedido</a>
+</p>
+
+@Html.ActionLink("Buscar Por Fecha", "BuscarPedidoPorFecha")
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.FechaPedido)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.FechaEntrega)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.EsExpress)
+            </th>
+            <th>
+                Monto total
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.FechaPedido)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.FechaEntrega)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.EsExpress)
+            </td>
+                <td>
+                    @item.CalcularTotal()
+                </td>
+            <td>
+                @Html.ActionLink("Agregar Articulos", "AgregarArticulo", new { id = item.Id }) 
+            </td>
+            
+        </tr>
+}
+    </tbody>
+</table>

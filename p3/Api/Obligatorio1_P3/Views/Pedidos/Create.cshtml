@@ -1,0 +1,54 @@
+﻿@model LogicaNegocio.Dominio.Pedido
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Create</h1>
+
+<h4>Pedido</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <select name="idCliente">
+                @foreach (var c in ViewBag.Clientes)
+                {
+                    <option value="@c.Id">@c.RazonSocial</option>
+                }
+            </select>
+            <div class="form-group">
+                <label asp-for="FechaEntrega" class="control-label"></label>
+                <input asp-for="FechaEntrega" class="form-control" type="date"/>
+                <span asp-validation-for="FechaEntrega" class="text-danger"></span>
+            </div>
+            <div class="form-group form-check">
+                <label class="form-check-label">
+                    <input class="form-check-input" asp-for="EsExpress" /> @Html.DisplayNameFor(model => model.EsExpress)
+                </label>
+            </div> 
+            <select name="idArticulo">
+                @foreach (var a in ViewBag.Articulos)
+                {
+                        <option value="@a.Id">@a.Nombre</option>
+                }
+            </select>
+            <div class="form-group">
+                <label for="Cantidad" class="control-label">Cantidad</label>
+                <input name="Cantidad" class="form-control" />
+            </div>
+            <p>@ViewBag.Mensaje</p>
+          
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+
+
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+

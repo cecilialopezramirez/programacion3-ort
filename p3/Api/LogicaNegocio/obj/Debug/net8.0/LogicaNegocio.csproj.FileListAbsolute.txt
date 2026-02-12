@@ -1,0 +1,24 @@
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaNegocio\bin\Debug\net8.0\LogicaNegocio.deps.json
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaNegocio\bin\Debug\net8.0\LogicaNegocio.dll
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaNegocio\bin\Debug\net8.0\LogicaNegocio.pdb
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaNegocio\obj\Debug\net8.0\LogicaNegocio.csproj.AssemblyReference.cache
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaNegocio\obj\Debug\net8.0\LogicaNegocio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaNegocio\obj\Debug\net8.0\LogicaNegocio.AssemblyInfoInputs.cache
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaNegocio\obj\Debug\net8.0\LogicaNegocio.AssemblyInfo.cs
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaNegocio\obj\Debug\net8.0\LogicaNegocio.csproj.CoreCompileInputs.cache
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaNegocio\obj\Debug\net8.0\LogicaNegocio.dll
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaNegocio\obj\Debug\net8.0\refint\LogicaNegocio.dll
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaNegocio\obj\Debug\net8.0\LogicaNegocio.pdb
+C:\Users\cecil\OneDrive\Escritorio\E-180237-0 (1)\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaNegocio\obj\Debug\net8.0\ref\LogicaNegocio.dll
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaNegocio\bin\Debug\net8.0\LogicaNegocio.deps.json
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaNegocio\bin\Debug\net8.0\LogicaNegocio.dll
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaNegocio\bin\Debug\net8.0\LogicaNegocio.pdb
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaNegocio\obj\Debug\net8.0\LogicaNegocio.csproj.AssemblyReference.cache
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaNegocio\obj\Debug\net8.0\LogicaNegocio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaNegocio\obj\Debug\net8.0\LogicaNegocio.AssemblyInfoInputs.cache
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaNegocio\obj\Debug\net8.0\LogicaNegocio.AssemblyInfo.cs
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaNegocio\obj\Debug\net8.0\LogicaNegocio.csproj.CoreCompileInputs.cache
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaNegocio\obj\Debug\net8.0\LogicaNegocio.dll
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaNegocio\obj\Debug\net8.0\refint\LogicaNegocio.dll
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaNegocio\obj\Debug\net8.0\LogicaNegocio.pdb
+C:\Users\cecil\OneDrive\Escritorio\ORT\Programación 3\Segundo Obligatorio completo\LucianaPrates316885-CeciliaLopez287806\Codigo\Api\LogicaNegocio\obj\Debug\net8.0\ref\LogicaNegocio.dll

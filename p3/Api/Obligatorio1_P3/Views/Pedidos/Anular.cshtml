@@ -1,0 +1,41 @@
+﻿@model LogicaNegocio.Dominio.Pedido
+
+@{
+    ViewData["Title"] = "Anular";
+}
+
+<h1>Anular</h1>
+
+<h3>Estas seguro que quieres anular este pedido?</h3>
+<div>
+    <h4>Pedido</h4>
+    <hr />
+    <dl class="row">
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.Id)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.FechaPedido)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.FechaPedido)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.FechaEntrega)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.FechaEntrega)
+        </dd>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.EsExpress)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.EsExpress)
+        </dd>
+    </dl>
+    
+    <form asp-action="Anular">
+        <input type="submit" value="Delete" class="btn btn-danger" /> |
+        <a asp-action="Index">Back to List</a>
+    </form>
+</div>
